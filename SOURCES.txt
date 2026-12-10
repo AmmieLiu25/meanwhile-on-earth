@@ -1,0 +1,22 @@
+Fintraffic / Digitraffic · CC BY 4.0
+https://www.digitraffic.fi/en/road-traffic/
+
+Hong Kong Transport Department
+https://data.gov.hk/en-data/dataset/hk-td-tis_2-traffic-snapshot-images
+
+IDOT / Travel Midwest
+https://travelmidwest.com/
+
+Icelandic Road and Coastal Administration / Vegagerðin
+https://umferdin.is/en/cameras
+
+NYC DOT
+https://www.nyc.gov/html/dot/html/motorist/atis.shtml
+
+Powered by TfL Open Data
+https://tfl.gov.uk/info-for/open-data-users/
+
+Fintraffic license: https://creativecommons.org/licenses/by/4.0/
+Fintraffic images are resized and tinted on the globe.
+
+Three.js: vendor/THREE-LICENSE.txt
