@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>Meanwhile, on Earth — prototype</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="world" tabindex="0" aria-label="Meanwhile, on Earth. A sphere of international road cameras. Hover a panel to view its image and times. Drag or use arrow keys to rotate. Scroll or use plus and minus to travel. Tab to explore images. Escape to close preview. Home to reset."></main>
+  <aside id="preview" hidden>
+    <img id="preview-image" alt="">
+    <p id="preview-title"></p>
+    <p id="preview-time"></p>
+    <p id="preview-local-time"></p>
+  </aside>
+  <p id="error" hidden role="alert">The 3D view could not start. Please use a browser with WebGL enabled and open this project through a local server.</p>
+  <noscript>This prototype needs JavaScript enabled.</noscript>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
